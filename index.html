@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INF2023AI @ DHBW</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="matrixCanvas"></canvas>
+    
+    <div class="terminal">
+        <div class="header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="title">bash -- inf2023ai@dhbw</span>
+        </div>
+        <div class="content" id="output">
+            </div>
+        <div class="input-line">
+            <span class="prompt">visitor@inf2023ai:~$</span>
+            <input type="text" id="commandInput" autocomplete="off" autofocus>
+        </div>
+    </div>
+
+    <script type="module" src="js/core.js"></script>
+</body>
+</html>
